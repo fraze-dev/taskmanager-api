@@ -1,0 +1,38 @@
+### Get all tasks
+GET http://localhost:7071/api/GetTasks
+
+###
+POST http://localhost:7071/api/CreateTask
+Content-Type: application/json
+
+{
+    "title": "Study Cosmos DB",
+    "description": "Learn about NoSQL databases in Azure",
+    "isCompleted": false,
+    "dueDate": "2025-12-28T00:00:00Z"
+}
+
+### Create another task
+POST http://localhost:7071/api/CreateTask
+Content-Type: application/json
+
+{
+    "title": "Deploy to Azure",
+    "description": "Deploy the function app to Azure",
+    "isCompleted": false,
+    "dueDate": "2025-12-30T00:00:00Z"   
+}
+
+### Create a completed task
+POST http://localhost:7071/api/CreateTask
+Content-Type: application/json
+
+{
+    "title": "Testing auto deletion",
+    "description": "Deploy the function app to Azure",
+    "isCompleted": true,
+    "dueDate": "2025-12-30T00:00:00Z"   
+}
+
+### Delete a task (replace with actual ID from GET response)
+DELETE http://localhost:7071/api/tasks/ab7b1371-d00b-4348-b9d2-2a0a2462565c
